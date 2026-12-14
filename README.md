@@ -1,6 +1,6 @@
 # Assistant conversationnel intelligent – Taysir Microfinance
 
-**Projet de fin d'études (PFA)**
+**Projet de fin d'année (PFA)**
 
 ## Présentation
 
